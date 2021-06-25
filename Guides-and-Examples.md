@@ -1,4 +1,3 @@
-# Guides and Examples
 ## Guides
 * [Complete Installation](https://github.com/urls-framework/URLS/blob/main/guides/INSTALL.md)
 * [Manual Installation](https://github.com/urls-framework/URLS/blob/main/guides/MANUAL_INSTALL.md)
