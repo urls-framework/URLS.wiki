@@ -1,4 +1,3 @@
-# Documentation - urls_404($doc=null, $showNoError=false)
 ## Description
 Sets a 404 error.
 | Returns |
