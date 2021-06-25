@@ -6,5 +6,5 @@ If you find any errors or just want to add to the Guides or Examples, feel free 
 ## Adding Guides and Examples
 If you want to add guides or examples, create a new page and then add a link to that page under the appropriate section in the [Guides and Examples](https://github.com/urls-framework/URLS/wiki/Guides-and-Examples) page. Also, at bottom of any examples, please add the following :
 > For more examples see [Guides and Examples](https://github.com/urls-framework/URLS/wiki/Guides-and-Examples).  
-> The source code for this example is at (link to source code).
+The source code for this example is at (link to source code).
 If there is no published source code, then you **do not** have to include the last line.
