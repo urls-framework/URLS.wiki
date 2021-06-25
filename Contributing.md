@@ -4,7 +4,7 @@ If you find any errors or just want to add to the documentation, feel free to ed
 ## Editing Guides and Examples
 If you find any errors or just want to add to the Guides or Examples, feel free to edit them.
 ## Adding Guides and Examples
-If you want to add guides or examples, create a new page and then add a link to that page under the appropriate section in the [Guides and Examples](https://github.com/urls-framework/URLS/wiki/Guides-and-Examples) page. Also, at bottom of any examples, please add the following :
+If you want to add guides or examples, create a new page and then add a link to that page under the appropriate section in the [Guides and Examples](https://github.com/urls-framework/URLS/wiki/Guides-and-Examples) page. Also, at bottom of any examples, please add the following:
 > For more examples see [Guides and Examples](https://github.com/urls-framework/URLS/wiki/Guides-and-Examples).  
 > The source code for this example is at (link to source code).
 
