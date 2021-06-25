@@ -24,6 +24,7 @@
    RewriteCond %{REQUEST_FILENAME} !-f
    RewriteCond %{REQUEST_FILENAME} !-d
    RewriteRule . (the base directory followed by the settings file name) [L]
+   RewriteRule ^$ (the base directory followed by the settings file name) [L]
    # --URLS END--
    ```
    Here is a complete example:
@@ -40,6 +41,7 @@
    RewriteCond %{REQUEST_FILENAME} !-f
    RewriteCond %{REQUEST_FILENAME} !-d
    RewriteRule . /blog/setting.php [L]
+   RewriteRule ^$ /blog/settings.php [L]
    # --URLS END--
    ```
 4. Start building your URLs!
