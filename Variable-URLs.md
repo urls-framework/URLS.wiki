@@ -1,5 +1,5 @@
 Variables URLs are similar to query strings except the query part is part of the url.
-\*note - This example assumes that you already have URLS installed.
+**Note:** This example assumes that you already have URLS installed.
 1. Create a new file named `posts.php` and fill it with:
    ```PHP
    <?php
@@ -100,5 +100,5 @@ You should recognize this file. The main difference from paths with regular urls
 ### The `$_ACCESS` Variable
 The access variable is similar to the `$_POST` and `$_GET` variables. It is an array that holds all variables from a variable url.
 
-For more examples see [GUIDES](https://github.com/urls-framework/URLS/blob/main/GUIDES.md).  
-The source code for this example is at [https://github.com/urls-framework/URLS/tree/main/examples/Variable%20URLs/scr](https://github.com/urls-framework/URLS/tree/main/examples/Variable%20URLs/scr).
+For more examples see [Guides and Examples](https://github.com/urls-framework/URLS/wiki/Guides-and-Examples).  
+The source code for this example is at [https://github.com/urls-framework/URLS/tree/main/examples/Simple%20Example/scr](https://github.com/urls-framework/URLS/tree/main/examples/Simple%20Example/scr).
