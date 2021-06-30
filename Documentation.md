@@ -5,6 +5,7 @@
 * [$URLS_SETTINGS](https://github.com/urls-framework/URLS/wiki/$URLS_SETTINGS)
 * [$URLS_VERSION](https://github.com/urls-framework/URLS/wiki/$URLS_VERSION)
 * [$_ACCESS](https://github.com/urls-framework/URLS/wiki/$_ACCESS)
+* [$ERROR_(HTTP Error Code)](https://github.com/urls-framework/URLS/wiki/$ERROR_(HTTP-Error-Code))
 ## Functions
 * [urls_401($doc=null, $showNoError=false)](https://github.com/urls-framework/URLS/wiki/urls_401($doc=null,-$showNoError=false))
 * [urls_403($doc=null, $showNoError=false)](https://github.com/urls-framework/URLS/wiki/urls_403($doc=null,-$showNoError=false))
