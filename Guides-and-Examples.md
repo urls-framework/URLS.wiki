@@ -1,6 +1,7 @@
 ## Guides
 * [Complete Installation](https://github.com/urls-framework/URLS/wiki/Install)
 * [Manual Installation](https://github.com/urls-framework/URLS/wiki/Manual-Install)
+* [Updating](https://github.com/urls-framework/URLS/wiki/Updating)
 
 ## Examples
 * [Simple Example](https://github.com/urls-framework/URLS/wiki/Simple-Example)
