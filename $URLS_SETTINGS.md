@@ -14,7 +14,7 @@ ex. urls_path('blog/', 'blog-home.php');
 */
 include 'urls/urls.php';
 $BASE_URL = '/';
-$URLS_SETTINGS = settings.php
+$URLS_SETTINGS = 'settings.php'
 
 urls_path('blog/', 'blog-home.php');
 urls_404();
