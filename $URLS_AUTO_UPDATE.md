@@ -1,5 +1,5 @@
 ## Description
-Sets whether the current project should auto update or not. URLS will only update for small bug fixes and security updates.
+Sets whether the current project should auto update or not. URLS will only update for small bug fixes and security updates. It is recommended to disable auto update in production as it will significantly slow load times.
 |   Set                  |         Call       |  Value | File | Default Value |
 | ---------------------- | ------------------ | ------ | ---- | ------------- |
 |   :heavy_check_mark:   | :x:                | Boolean | Settings File | TRUE |
