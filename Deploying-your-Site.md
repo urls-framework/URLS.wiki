@@ -10,6 +10,8 @@ Deploying your site is not very different than deploying any other PHP site. How
    */
    include 'urls/urls.php';
    $BASE_URL = '/';
+   
+   // For Production
    $URLS_DEBUG = false;
    $URLS_AUTO_UPDATE = false;
    
