@@ -18,3 +18,4 @@ Deploying your site is not very different than deploying any other PHP site. How
    
    ?>
    ```
+2. Deploy your site as you would any other PHP site. Each host is a little different. See your hosting provider's documentation for instructions.
