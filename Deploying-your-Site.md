@@ -10,8 +10,8 @@ Deploying your site is not very different than deploying any other PHP site. How
    */
    include 'urls/urls.php';
    $BASE_URL = '/';
-   **$URLS_DEBUG = false;**
-   **$URLS_AUTO_UPDATE = false;**
+   $URLS_DEBUG = false;
+   $URLS_AUTO_UPDATE = false;
    
    urls_path('blog/', 'blog-home.php');
    urls_404();
