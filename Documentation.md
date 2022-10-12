@@ -2,7 +2,7 @@ This is the documentation for the URLS Framework.
 ## Classes
 * [Urls(...$pathArrays)](class-Urls(...$pathArrays))
   * ### Methods
-    * [\_\_construct(...$pathArrays)](Urls::__construct(...$pathArrays))
+    * [\_\_construct(...$pathArrays)](Urls\:\:\_\_construct\(...$pathArrays\))
     * [exe()](Urls::exe())
     * [path($path, $file, $end=false, $cs=null, $vars=null)](Urls::path($path,-$file,-$end=false,-$cs=null,-$vars=null))
     * [static rewriteCond($cond, $htaccess=null)](static-Urls::rewriteCond($cond,-$htaccess=null))
