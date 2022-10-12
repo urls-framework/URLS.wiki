@@ -13,12 +13,16 @@ Sets a default set of paths.
 <?php
 /*
 URLS framework url config file.
+
 Add your paths here:
 ex. $urls->path('blog/', 'blog-home.php', true);
 */
 include 'urls/Urls.php';
 Urls::$base = '/';
+
 $urls = new Urls('blog/', 'blog-home.php', false, true, null);
+
 $urls->exe();
+
 ?>
 ```
