@@ -1,5 +1,5 @@
 ## Classes
-* [Urls(...$pathArrays)](hurls-framework/URLS/wiki/class-Urls(...$pathArrays))
+* [Urls(...$pathArrays)](urls-framework/URLS/wiki/class-Urls(...$pathArrays))
   * ### Variables
   * [$BASE_URL](https://github.com/urls-framework/URLS/wiki/$BASE_URL)
   * [$URLS_AUTO_UPDATE](https://github.com/urls-framework/URLS/wiki/$URLS_AUTO_UPDATE)
