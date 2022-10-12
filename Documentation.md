@@ -1,6 +1,8 @@
 ## Classes
-* [Urls(...$pathArrays)](class-Urls(...%24pathArrays))
-  * ### Variables
+* [Urls(...$pathArrays)](class-Urls%28...%2524pathArrays%29)
+  * ### Methods
+    * [\_\_construct(...$pathArrays)](Urls%3A%3A\_\_construct%28...%24pathArrays%29)
+  * ### Properties
     * [$BASE_URL](https://github.com/urls-framework/URLS/wiki/$BASE_URL)
     * [$URLS_AUTO_UPDATE](https://github.com/urls-framework/URLS/wiki/$URLS_AUTO_UPDATE)
     * [$URLS_DEBUG](https://github.com/urls-framework/URLS/wiki/$URLS_DEBUG)
