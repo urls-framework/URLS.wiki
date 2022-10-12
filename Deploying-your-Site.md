@@ -12,6 +12,7 @@ Deploying your site is not very different than deploying any other PHP site. How
    Urls::$base = '/';
    Urls::$debug = false;
    Urls::$autoUpdate = false;
+
    $urls = new Urls;
    $urls->path('blog/', 'blog-home.php', true);
    $urls->exe();
