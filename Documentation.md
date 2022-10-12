@@ -1,5 +1,5 @@
 ## Classes
-* [Urls(...$pathArrays)](class-Urls(...$pathArrays))
+* [Urls(...$pathArrays)](class-Urls(...%24pathArrays))
   * ### Variables
   * [$BASE_URL](https://github.com/urls-framework/URLS/wiki/$BASE_URL)
   * [$URLS_AUTO_UPDATE](https://github.com/urls-framework/URLS/wiki/$URLS_AUTO_UPDATE)
