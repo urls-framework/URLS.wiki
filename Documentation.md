@@ -1,29 +1,35 @@
-## Description
-Triggers a 404 HTTP error.
-| Returns |
-| ------- |
-|  void   |
-
-### Parameters
-| Parameter | Default |  Type  |      Required      | Description |
-| --------- | ------- | ------ | ------------------ | ----------- |
-|   $doc    | NULL    | String | :x:                | The path to the file you want to display. |
-| $showNoError | False | Bool  | :x:                | Whether or not you want to show a custom or URLS default error. If true, the browser will handle the error. |
-## Examples
-```PHP
-<!-- blog-home.php -->
-<!DOCTYPE html>
-<html>
-<head>
-   <meta charset="utf-8">
-   <title>My Blog - Home</title>
-</head>
-<body>
-<h1>This is my Blog</h1>
-
-<?php Urls::$self->error_404("errors/404_error.php", false); ?>
-
-<p>Welcome!</p>
-</body>
-</html>
-```
+This is the documentation for the URLS Framework.
+## Classes
+* [Urls(...$pathArrays)](class-Urls(...$pathArrays))
+  * ### Methods
+    * [\_\_construct(...$pathArrays)](Urls::__construct(...$pathArrays))
+    * [exe()](Urls::exe())
+    * [path($path, $file, $end=false, $cs=null, $vars=null)](Urls::path($path,-$file,-$end=false,-$cs=null,-$vars=null))
+    * [static rewriteCond($cond, $htaccess=null)](static-Urls::rewriteCond($cond,-$htaccess=null))
+    * [static rewriteCondRemove($cond, $htaccess=null)](static-Urls::rewriteCondRemove($cond,-$htaccess=null))
+    * [redirect($path, $to, $cs=true, $type=null)](Urls::redirect($path,-$to,-$cs=true,-$type=null))
+    * [static echo($echo='')](static-Urls::echo($echo=''))
+    * [response_code($error, $doc=null, $showNoError=false)](Urls::response_code($error,-$doc=null,-$showNoError=false))
+    * [error_404($doc=null, $showNoError=false)](Urls::error_404($doc=null,-$showNoError=false))
+    * [error_403($doc=null, $showNoError=false)](Urls::error_403($doc=null,-$showNoError=false))
+    * [error_401($doc=null, $showNoError=false)](Urls::error_401($doc=null,-$showNoError=false))
+    * [error_400($doc=null, $showNoError=false)](Urls::error_400($doc=null,-$showNoError=false))
+    * [error_500($doc=null, $showNoError=false)](https://github.com/urls-framework/URLS/blob/main/docs/classes/methods/error_500.md)
+    * [error($doc=null, $str=null, $template="other", $code=null)](Urls::error_500($doc=null,-$showNoError=false))
+  * ### Constants
+    * [Urls::VERSION](Urls::VERSION)
+  * ### Properties
+    * [static $access](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/access.md)
+    * [static $debug](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/debug.md)
+    * [static $autoUpdate](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/autoUpdate.md)
+    * [static $vars](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/vars.md)
+    * [static $base](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/base.md)
+    * [static $cs](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/cs.md)
+    * [static $objects](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/objects.md)
+    * [static $self](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/self.md)
+    * [static $objectsCalled](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/objectsCalled.md)
+    * [static $successPaths](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/successPaths.md)
+    * [static $defaultErrors](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/defaultErrors.md)
+    * [$errors](https://github.com/urls-framework/URLS/blob/main/docs/classes/properties/errors.md)
+## Functions
+* [urls_update()](https://github.com/urls-framework/URLS/blob/main/docs/functions/urls_update.md)
