@@ -8,3 +8,5 @@ For a guide on how to install URLS, go to [here](https://github.com/urls-framewo
 For the complete URLS Framework documentation, click [here](https://github.com/urls-framework/URLS/wiki/Documentation).
 ## Guides and Examples
 For guides and examples of URLS, click [here](https://github.com/urls-framework/URLS/wiki/Guides-and-Examples).
+## Complete Tutorial
+For a complete tutorial of URLS, see [github.com/urls-framework/URLS/blob/main/guides/tutorial/COMPLETE_TUTORIAL.md](https://github.com/urls-framework/URLS/blob/main/guides/tutorial/COMPLETE_TUTORIAL.md).
